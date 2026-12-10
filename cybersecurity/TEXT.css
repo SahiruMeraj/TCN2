@@ -1,0 +1,25 @@
+@charset "utf-8";
+.subtitle {
+    font-family: andika;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 26px;
+    text-align: left;
+    text-decoration: none;
+}
+.title {
+    font-variant: small-caps;
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    text-align: center;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 35px;
+    color: #282828;
+}
+.paragraph {
+    font-family: actor;
+    font-style: normal;
+    font-weight: 400;
+    text-align: justify;
+
+}
